@@ -1,0 +1,14 @@
+N = 1000
+
+--- Best to Worst Complexity---
+
+Constant:     O(1)          ->  1
+Logarithmic:  O(logN)       ->  10
+square root:  O(sqrt(N))    ->  32
+Linear:       O(N)          ->  1000
+Linearithmic: O(NlogN)      ->  10,000
+quadratic:    O(N*N)        ->  1,000,000
+
+
+
+
