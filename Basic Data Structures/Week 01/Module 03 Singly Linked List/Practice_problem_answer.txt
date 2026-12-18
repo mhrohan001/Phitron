@@ -1,0 +1,6 @@
+(a)	Additional memory required for pointers
+(b)	Fixed size, costly insertion/deletion, sequential memory requirement
+(c)	500
+(d)	1020
+(e)	1
+(f)	−1
